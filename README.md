@@ -17,27 +17,27 @@
 
 ## 当前版本
 
-当前建议下载 0.1.10 版本对应平台的安装包：
+当前建议下载 0.1.12 版本对应平台的安装包：
 
 Windows：
 
-- `oni-database-v0.1.10-x64-zh-CN.msi`
+- [Windows x64 简体中文安装包](https://github.com/mengzhishang123/oni-release/releases/download/v0.1.12/oni-database-v0.1.12-x64-zh-CN-setup.exe)
 
 Linux：
 
-- `oni-database-v0.1.10-linux-x86_64.AppImage`
-- `oni-database-v0.1.10-linux-amd64.deb`
-- `oni-database-v0.1.10-linux-x86_64.rpm`
+- `oni-database-v0.1.12-linux-x86_64.AppImage`
+- `oni-database-v0.1.12-linux-amd64.deb`
+- `oni-database-v0.1.12-linux-x86_64.rpm`
 
 校验文件：
 
-- `oni-database-v0.1.10-sha256.txt`
-- `oni-database-v0.1.10-linux-sha256.txt`
+- `oni-database-v0.1.12-sha256.txt`
+- `oni-database-v0.1.12-linux-sha256.txt`
 
 ## 安装提示
 
 - Windows 安装完成后可从开始菜单或桌面快捷方式启动
-- 本版 Windows MSI 未签名，安装时可能显示未知发布者；请通过下方 SHA256 文件核对下载完整性
+- 本版 Windows EXE 安装包未签名，安装时可能显示未知发布者。可使用 SHA256 校验文件核对下载完整性
 - Windows 安装器不会自动下载 WebView2 运行时；如果目标电脑缺少 WebView2，程序可能无法正常启动
 - Linux 用户可优先尝试 AppImage；Debian / Ubuntu 系可使用 `.deb`，Fedora / RHEL 系可使用 `.rpm`
 - Linux 包基于 Ubuntu 22.04 构建；真实 Linux 桌面的显示、交互和覆盖升级仍待验证
@@ -45,4 +45,4 @@ Linux：
 
 ## 校验信息
 
-Release 附件中的 `oni-database-v0.1.10-sha256.txt` 与 `oni-database-v0.1.10-linux-sha256.txt` 可用于校验对应平台安装包的完整性。
+Release 附件中的 `oni-database-v0.1.12-sha256.txt` 与 `oni-database-v0.1.12-linux-sha256.txt` 可用于校验对应平台安装包的完整性。
