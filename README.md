@@ -17,22 +17,22 @@
 
 ## 当前版本
 
-当前建议下载 0.1.12 版本对应平台的安装包：
+当前建议下载 0.1.13 版本对应平台的安装包：
 
 Windows：
 
-- [Windows x64 简体中文安装包](https://github.com/mengzhishang123/oni-release/releases/download/v0.1.12/oni-database-v0.1.12-x64-zh-CN-setup.exe)
+- [Windows x64 简体中文安装包](https://github.com/mengzhishang123/oni-release/releases/download/v0.1.13/oni-database-v0.1.13-x64-zh-CN-setup.exe)
 
 Linux：
 
-- `oni-database-v0.1.12-linux-x86_64.AppImage`
-- `oni-database-v0.1.12-linux-amd64.deb`
-- `oni-database-v0.1.12-linux-x86_64.rpm`
+- `oni-database-v0.1.13-linux-x86_64.AppImage`
+- `oni-database-v0.1.13-linux-amd64.deb`
+- `oni-database-v0.1.13-linux-x86_64.rpm`
 
 校验文件：
 
-- `oni-database-v0.1.12-sha256.txt`
-- `oni-database-v0.1.12-linux-sha256.txt`
+- `oni-database-v0.1.13-sha256.txt`
+- `oni-database-v0.1.13-linux-sha256.txt`
 
 ## 安装提示
 
@@ -45,4 +45,4 @@ Linux：
 
 ## 校验信息
 
-Release 附件中的 `oni-database-v0.1.12-sha256.txt` 与 `oni-database-v0.1.12-linux-sha256.txt` 可用于校验对应平台安装包的完整性。
+Release 附件中的 `oni-database-v0.1.13-sha256.txt` 与 `oni-database-v0.1.13-linux-sha256.txt` 可用于校验对应平台安装包的完整性。
